@@ -100,3 +100,5 @@ CrossEntropy,CORE,77.92,95.49,76.17,No,ResNet50,torchvision ckpt
 CrossEntropy,CORE,77.75,91.34,81.14,No,ViT-B/16,torchvision ckpt
 CrossEntropy,CORE,80.83,92.23,81.60,No,Swin-T,torchvision ckpt
 CrossEntropy,CORE,90.33,98.00,86.10,No,RegNet_Y_16GF,torchvision ckpt
+CrossEntropy,SISOM,77.41,88.00,76.19,No,ResNet50,torchvision ckpt
+CrossEntropy,SISOMe,78.79,89.45,76.19,No,ResNet50,torchvision ckpt
